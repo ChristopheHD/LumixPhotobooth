@@ -32,7 +32,7 @@
     "autoprefixer": "^10.5.2",
     "electron": "^43.8.1",
     "eslint": "^10.8.0",
-    "globals": "^17.8.0",
+    "globals": "^17.14.0",
     "postcss": "^8.5.25",
     "postcss-cli": "^11.0.1",
     "postcss-sort-media-queries": "^6.6.2",

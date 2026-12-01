@@ -32,12 +32,12 @@
     "autoprefixer": "^10.5.2",
     "electron": "^43.8.1",
     "eslint": "^10.16.0",
-    "globals": "^17.8.0",
+    "globals": "^17.14.0",
     "postcss": "^8.5.25",
     "postcss-cli": "^11.0.1",
     "postcss-sort-media-queries": "^6.6.2",
     "sass": "^1.65.1",
-    "through2": "^5.0.10"
+    "through2": "^5.0.13"
   },
   "dependencies": {
     "i18next": "^26.3.4",

@@ -50,6 +50,6 @@
   "overrides": {
     "js-yaml": "3.15.2",
     "json5": "1.0.2",
-    "minimatch": "11.0.1"
+    "minimatch": "11.0.7"
   }
 }
